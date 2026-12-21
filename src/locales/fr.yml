@@ -1,0 +1,145 @@
+extName: Embedeck
+extDescription: "L'aperçu de vos liens sur Discord, X, WhatsApp et 12 autres applis, sur chaque appareil, en clair et en sombre."
+locale:
+  direction: ltr
+  language: fr
+language:
+  label: Langue
+  automatic: Comme le navigateur
+notifications: Notifications
+loading: Lecture de la page
+view:
+  previews: Aperçus
+  audit: Problèmes
+  editor: Modifier
+header:
+  refresh: Relire la page
+  expand: Ouvrir dans un onglet
+address:
+  label: Adresse à prévisualiser
+  submit: Prévisualiser cette adresse
+  leave: "Revenir à l'onglet actif"
+  invalid: Saisissez une adresse web, par exemple example.com.
+filter:
+  platforms: Applis à afficher
+  all: Toutes les applis
+  devices: Appareils à afficher
+  schemes: Thèmes à afficher
+device:
+  phone: Mobile
+  tablet: Tablette
+  desktop: Ordinateur
+scheme:
+  light: Clair
+  dark: Sombre
+preview:
+  author: Alex
+  postedAgo: 2 h
+  fromHost: De $1
+  noCard: "Aucune carte ici : cette appli n'affiche que le lien."
+export:
+  copy: Copier en image
+  download: Télécharger en image
+  copied: Image copiée
+  downloaded: Image téléchargée
+  failed: "Échec de l'export"
+  failedHelp: "Cliquez sur l'aperçu, puis réessayez."
+  accessDenied: "Embedeck a besoin d'accéder au site qui héberge l'image pour l'inclure dans le fichier."
+access:
+  title: Cet onglet n'est pas encore lisible
+  help: "Cliquez sur l'icône d'Embedeck dans la barre d'outils depuis cet onglet, ou autorisez tous les sites pour que les aperçus vous suivent d'onglet en onglet. Les pages du navigateur et des boutiques d'extensions restent illisibles."
+  allowSite: Autoriser ce site
+  allowAll: Autoriser tous les sites
+crawl:
+  title: Vérification du robot indisponible
+  pending: Vérification de ce que reçoivent les robots…
+  received: "Les aperçus montrent ce que reçoivent les applis."
+  incomplete: "Les applis ne reçoivent pas toutes les balises de la page."
+  fromTab: "Ces aperçus viennent de votre onglet ouvert : les applis peuvent afficher autre chose."
+  unidentified: "Page lue sans JavaScript, mais comme un navigateur ordinaire. Avec l'accès à ce site, Embedeck la demande comme le robot d'une appli."
+  httpError: "Le site a répondu par l'erreur $1."
+  blocked: "Le site a refusé le robot avec l'erreur $1. Certains pare-feu bloquent les robots qu'ils ne peuvent pas vérifier, même quand ceux des applis passent."
+  needsAccess: "Embedeck a besoin d'accéder à ce site pour demander la page comme le robot d'une appli."
+  notHtml: "Cette adresse est un fichier, pas une page web : elle n'a pas de balises."
+  notWeb: "Cette page n'est pas sur le web : aucun robot d'appli ne peut l'atteindre."
+  unreachable: "Le site n'a pas répondu."
+  unreachableHelp: "Le site n'a pas répondu, ou il redirige vers un autre domaine. Autoriser tous les sites permet à Embedeck de suivre les redirections."
+severity:
+  error: Erreur
+  warning: Avertissement
+  tip: Conseil
+audit:
+  affected: Applis concernées
+  clean: Aucun problème
+  cleanHelp: Chaque appli reçoit un titre, une description et une image qu'elle peut afficher.
+  cardMissing:
+    title: Pas de balise twitter:card
+    help: "Ajoutez twitter:card avec summary_large_image pour obtenir la grande image. X n'est pas la seule appli à la lire."
+  crawlerDifferent:
+    title: "Votre onglet contient d'autres valeurs"
+    help: "Les aperçus montrent ce que reçoivent les applis, pas votre onglet. Certains sites y laissent d'anciennes balises quand vous passez d'une page à l'autre."
+  descriptionLong:
+    title: Description trop longue
+    help: "Les applis la coupent avant la fin. Commencez par l'essentiel."
+  descriptionMissing:
+    title: Pas de balise og:description
+    help: "Les applis n'affichent rien, ou choisissent un texte elles-mêmes."
+  hiddenFromCrawlers:
+    title: Balises invisibles pour les applis
+    help: "Ces balises sont ajoutées en JavaScript, que les robots des applis n'exécutent pas. Écrivez-les dans le HTML envoyé par le serveur."
+  imageAltMissing:
+    title: Pas de balise og:image:alt
+    help: "Décrivez l'image pour les personnes qui utilisent un lecteur d'écran."
+  imageBroken:
+    title: Image impossible à charger
+    help: "Vérifiez que l'adresse existe et que le serveur autorise les autres sites à l'afficher."
+  imageCropped:
+    title: Image recadrée
+    help: "Ces applis recadrent à environ 1,91:1. Utilisez 1200 × 630, ou gardez l'important au centre."
+  imageFormat:
+    title: "Format d'image mal pris en charge"
+    help: Utilisez JPEG ou PNG. Plusieurs applis ignorent SVG et AVIF.
+  imageHeavy:
+    title: Image trop lourde
+    help: "Ces applis la réduisent ou ne l'affichent pas. Compressez-la sous 600 Ko pour qu'elle passe partout."
+  imageInsecure:
+    title: Image servie en http
+    help: Utilisez une adresse https. Certaines applis refusent les autres.
+  imageMissing:
+    title: Pas de balise og:image
+    help: "La carte n'a pas d'image. Ajoutez-en une de 1200 × 630."
+  imageRelative:
+    title: "Adresse d'image incomplète"
+    help: "Écrivez l'adresse entière, en commençant par https://. Beaucoup de robots ignorent les adresses relatives."
+  imageSizeMismatch:
+    title: "Taille d'image déclarée inexacte"
+    help: og:image:width et og:image:height doivent correspondre au fichier.
+  imageSmall:
+    title: Image trop petite
+    help: Ces applis passent à une carte réduite. Utilisez 1200 × 630.
+  siteNameMissing:
+    title: Pas de balise og:site_name
+    help: Les applis affichent le domaine au lieu du nom de votre site.
+  titleLong:
+    title: Titre trop long
+    help: "Les applis le coupent avant la fin. Commencez par l'essentiel."
+  titleMissing:
+    title: Pas de balise og:title
+    help: "Les applis utilisent le titre de la page, ou n'affichent aucune carte."
+  urlMismatch:
+    title: og:url pointe vers un autre domaine
+    help: Certaines applis affichent ce domaine, ou lisent ses balises à la place de celles-ci.
+editor:
+  title: Titre
+  description: Description
+  image: "Adresse de l'image"
+  siteName: Nom du site
+  themeColor: Couleur sur Discord
+  card: Taille de la carte
+  cardLarge: Grande
+  cardSmall: Petite
+  html: Balises à coller dans le head de la page
+  copy: Copier les balises
+  copied: Balises copiées
+  copyFailed: Échec de la copie
+  reset: Annuler mes modifications

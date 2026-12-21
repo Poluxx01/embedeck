@@ -1,0 +1,23 @@
+{
+  "extends": "./.wxt/tsconfig.json",
+  "compilerOptions": {
+    "allowImportingTsExtensions": true,
+    "jsx": "react-jsx",
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noUncheckedIndexedAccess": true,
+    "noUncheckedSideEffectImports": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "types": ["node", "unplugin-icons/types/react"]
+  },
+  "include": [
+    ".wxt/wxt.d.ts",
+    ".storybook/**/*",
+    "config/**/*",
+    "src/**/*",
+    "tests/**/*",
+    "*.config.ts"
+  ],
+  "exclude": [".output", "node_modules", "storybook-static"]
+}

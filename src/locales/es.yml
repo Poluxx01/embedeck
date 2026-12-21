@@ -1,0 +1,145 @@
+extName: Embedeck
+extDescription: Mira cómo se ven tus enlaces en Discord, X, WhatsApp y 12 apps más, en cada dispositivo, en claro y oscuro.
+locale:
+  direction: ltr
+  language: es
+language:
+  label: Idioma
+  automatic: Igual que el navegador
+notifications: Notificaciones
+loading: Leyendo la página
+view:
+  previews: Vistas previas
+  audit: Problemas
+  editor: Editar
+header:
+  refresh: Volver a leer la página
+  expand: Abrir en una pestaña
+address:
+  label: Dirección que previsualizar
+  submit: Previsualizar esta dirección
+  leave: Volver a la pestaña actual
+  invalid: Escribe una dirección web, por ejemplo example.com.
+filter:
+  platforms: Apps que mostrar
+  all: Todas las apps
+  devices: Dispositivos que mostrar
+  schemes: Temas que mostrar
+device:
+  phone: Móvil
+  tablet: Tableta
+  desktop: Ordenador
+scheme:
+  light: Claro
+  dark: Oscuro
+preview:
+  author: Alex
+  postedAgo: 2 h
+  fromHost: De $1
+  noCard: "Aquí no hay tarjeta: esta app solo muestra el enlace."
+export:
+  copy: Copiar como imagen
+  download: Descargar como imagen
+  copied: Imagen copiada
+  downloaded: Imagen descargada
+  failed: No se pudo exportar
+  failedHelp: Haz clic en la vista previa e inténtalo de nuevo.
+  accessDenied: Embedeck necesita acceso al sitio que aloja la imagen para incluirla en el archivo.
+access:
+  title: Esta pestaña aún no se puede leer
+  help: Haz clic en el icono de Embedeck en la barra de herramientas desde esta pestaña, o permite todos los sitios para que las vistas previas te sigan de una pestaña a otra. Las páginas del navegador y las tiendas de extensiones nunca se pueden leer.
+  allowSite: Permitir este sitio
+  allowAll: Permitir todos los sitios
+crawl:
+  title: Comprobación del rastreador no disponible
+  pending: Comprobando qué reciben los rastreadores…
+  received: "Las vistas previas muestran lo que reciben las apps."
+  incomplete: "Las apps no reciben todas las etiquetas de la página."
+  fromTab: "Estas vistas previas salen de tu pestaña abierta: las apps pueden mostrar otra cosa."
+  unidentified: Leída sin JavaScript, pero como un navegador normal. Con acceso a este sitio, Embedeck pide la página como el rastreador de una app.
+  httpError: "El sitio respondió con el error $1."
+  blocked: "El sitio rechazó el rastreador con el error $1. Algunos cortafuegos bloquean rastreadores que no pueden verificar, aunque los de las apps sí pasen."
+  needsAccess: Embedeck necesita acceso a este sitio para pedir la página como el rastreador de una app.
+  notHtml: Esta dirección es un archivo, no una página web, así que no tiene etiquetas.
+  notWeb: "Esta página no está en la web, así que ningún rastreador de apps puede llegar a ella."
+  unreachable: "El sitio no respondió."
+  unreachableHelp: El sitio no respondió o redirige a otro dominio. Si permites todos los sitios, Embedeck puede seguir las redirecciones.
+severity:
+  error: Error
+  warning: Advertencia
+  tip: Consejo
+audit:
+  affected: Apps afectadas
+  clean: Ningún problema
+  cleanHelp: Cada app recibe un título, una descripción y una imagen que puede mostrar.
+  cardMissing:
+    title: Falta la etiqueta twitter:card
+    help: Añade twitter:card con summary_large_image para obtener la imagen grande. X no es la única app que la lee.
+  crawlerDifferent:
+    title: "Tu pestaña tiene otros valores"
+    help: "Las vistas previas muestran lo que reciben las apps, no tu pestaña. Algunos sitios dejan en ella etiquetas antiguas al pasar de una página a otra."
+  descriptionLong:
+    title: Descripción demasiado larga
+    help: Las apps la cortan antes del final. Empieza por lo importante.
+  descriptionMissing:
+    title: Falta la etiqueta og:description
+    help: Las apps no muestran nada o eligen un texto por su cuenta.
+  hiddenFromCrawlers:
+    title: Etiquetas invisibles para las apps
+    help: Las añade JavaScript, que los rastreadores de las apps no ejecutan. Escríbelas en el HTML que envía el servidor.
+  imageAltMissing:
+    title: Falta la etiqueta og:image:alt
+    help: Describe la imagen para quienes usan un lector de pantalla.
+  imageBroken:
+    title: No se puede cargar la imagen
+    help: Comprueba que la dirección existe y que el servidor permite mostrarla en otros sitios.
+  imageCropped:
+    title: La imagen se recortará
+    help: Estas apps recortan a unos 1,91:1. Usa 1200 × 630 o deja lo importante en el centro.
+  imageFormat:
+    title: Formato de imagen no compatible en todas partes
+    help: Usa JPEG o PNG. Varias apps ignoran SVG y AVIF.
+  imageHeavy:
+    title: Imagen demasiado pesada
+    help: Estas apps la reducen o no la muestran. Comprímela por debajo de 600 KB para que funcione en todas.
+  imageInsecure:
+    title: Imagen servida por http
+    help: Usa una dirección https. Algunas apps rechazan las demás.
+  imageMissing:
+    title: Falta la etiqueta og:image
+    help: La tarjeta no tiene imagen. Añade una de 1200 × 630.
+  imageRelative:
+    title: Dirección de imagen incompleta
+    help: Escribe la dirección completa, empezando por https://. Muchos rastreadores ignoran las relativas.
+  imageSizeMismatch:
+    title: El tamaño declarado de la imagen no coincide
+    help: og:image:width y og:image:height deben coincidir con el archivo.
+  imageSmall:
+    title: Imagen demasiado pequeña
+    help: Estas apps muestran una tarjeta más pequeña. Usa 1200 × 630.
+  siteNameMissing:
+    title: Falta la etiqueta og:site_name
+    help: Las apps muestran el dominio en lugar del nombre de tu sitio.
+  titleLong:
+    title: Título demasiado largo
+    help: Las apps lo cortan antes del final. Empieza por lo importante.
+  titleMissing:
+    title: Falta la etiqueta og:title
+    help: Las apps usan el título de la página o no muestran ninguna tarjeta.
+  urlMismatch:
+    title: og:url apunta a otro dominio
+    help: Algunas apps muestran ese dominio o leen sus etiquetas en lugar de estas.
+editor:
+  title: Título
+  description: Descripción
+  image: Dirección de la imagen
+  siteName: Nombre del sitio
+  themeColor: Color en Discord
+  card: Tamaño de la tarjeta
+  cardLarge: Grande
+  cardSmall: Pequeña
+  html: Etiquetas para pegar en el head de la página
+  copy: Copiar etiquetas
+  copied: Etiquetas copiadas
+  copyFailed: No se pudo copiar
+  reset: Deshacer mis cambios

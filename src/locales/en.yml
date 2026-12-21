@@ -1,0 +1,145 @@
+extName: Embedeck
+extDescription: See how any link looks on Discord, X, WhatsApp and 12 more apps, on every device, in light and dark mode.
+locale:
+  direction: ltr
+  language: en
+language:
+  label: Language
+  automatic: Same as the browser
+notifications: Notifications
+loading: Reading the page
+view:
+  previews: Previews
+  audit: Issues
+  editor: Edit
+header:
+  refresh: Read the page again
+  expand: Open in a full tab
+address:
+  label: Address to preview
+  submit: Preview this address
+  leave: Back to the current tab
+  invalid: Enter a web address, such as example.com.
+filter:
+  platforms: Apps to show
+  all: All apps
+  devices: Devices to show
+  schemes: Themes to show
+device:
+  phone: Phone
+  tablet: Tablet
+  desktop: Desktop
+scheme:
+  light: Light
+  dark: Dark
+preview:
+  author: Alex
+  postedAgo: 2h
+  fromHost: From $1
+  noCard: "No card here: this app only shows the link."
+export:
+  copy: Copy as image
+  download: Download as image
+  copied: Image copied
+  downloaded: Image downloaded
+  failed: Export failed
+  failedHelp: Click the preview, then try again.
+  accessDenied: Embedeck needs access to the site hosting the image to put it in the file.
+access:
+  title: This tab can't be read yet
+  help: Click the Embedeck icon in the toolbar while on this tab, or allow every site so previews follow you from tab to tab. Browser pages and stores can never be read.
+  allowSite: Allow this site
+  allowAll: Allow all sites
+crawl:
+  title: Crawler check unavailable
+  pending: Checking what crawlers receive…
+  received: "The previews show what apps receive."
+  incomplete: "Apps don't receive all of the page's tags."
+  fromTab: "These previews come from your open tab, so apps may show something else."
+  unidentified: Read without JavaScript, but as a regular browser. With access to this site, Embedeck asks for the page the way an app's crawler does.
+  httpError: "The site answered with error $1."
+  blocked: "The site refused the crawler with error $1. Some firewalls block crawlers they can't verify, even when real apps get through."
+  needsAccess: Embedeck needs access to this site to request the page the way an app's crawler does.
+  notHtml: This address is a file, not a web page, so it has no tags.
+  notWeb: "This page isn't on the web, so no app's crawler can reach it."
+  unreachable: "The site didn't answer."
+  unreachableHelp: The site didn't answer, or it redirects to another domain. Allowing all sites lets Embedeck follow redirects.
+severity:
+  error: Error
+  warning: Warning
+  tip: Tip
+audit:
+  affected: Affected apps
+  clean: No issues found
+  cleanHelp: Every app gets a title, a description and an image it can display.
+  cardMissing:
+    title: No twitter:card tag
+    help: Add twitter:card with summary_large_image to get the large image. X isn't the only app that reads it.
+  crawlerDifferent:
+    title: "Your tab has other values"
+    help: "The previews show what apps receive, not your tab. Some sites leave old tags in the tab when you move from page to page."
+  descriptionLong:
+    title: Description too long
+    help: Apps cut it before the end. Put what matters first.
+  descriptionMissing:
+    title: No og:description tag
+    help: Apps show nothing, or pick a text themselves.
+  hiddenFromCrawlers:
+    title: Tags invisible to apps
+    help: JavaScript adds these tags, and app crawlers don't run it. Write them in the HTML the server sends.
+  imageAltMissing:
+    title: No og:image:alt tag
+    help: Describe the image for people who use a screen reader.
+  imageBroken:
+    title: Image can't be loaded
+    help: Check that the address exists and that the server allows other sites to show it.
+  imageCropped:
+    title: Image will be cropped
+    help: These apps crop to about 1.91:1. Use 1200 × 630, or keep the important part in the center.
+  imageFormat:
+    title: Image format not supported everywhere
+    help: Use JPEG or PNG. Several apps ignore SVG and AVIF.
+  imageHeavy:
+    title: Image too heavy
+    help: These apps shrink it or leave it out. Compress it below 600 KB to be safe everywhere.
+  imageInsecure:
+    title: Image served over http
+    help: Use an https address. Some apps refuse the others.
+  imageMissing:
+    title: No og:image tag
+    help: The card has no image. Add one of 1200 × 630.
+  imageRelative:
+    title: Incomplete image address
+    help: Write the full address, starting with https://. Many crawlers ignore relative ones.
+  imageSizeMismatch:
+    title: Declared image size is wrong
+    help: og:image:width and og:image:height must match the file.
+  imageSmall:
+    title: Image too small
+    help: These apps fall back to a smaller card. Use 1200 × 630.
+  siteNameMissing:
+    title: No og:site_name tag
+    help: Apps show the domain instead of your site's name.
+  titleLong:
+    title: Title too long
+    help: Apps cut it before the end. Put what matters first.
+  titleMissing:
+    title: No og:title tag
+    help: Apps use the page title, or show no card at all.
+  urlMismatch:
+    title: og:url points to another domain
+    help: Some apps show that domain, or read its tags instead of these.
+editor:
+  title: Title
+  description: Description
+  image: Image address
+  siteName: Site name
+  themeColor: Discord color
+  card: Card size
+  cardLarge: Large
+  cardSmall: Small
+  html: Tags to paste in the page's head
+  copy: Copy tags
+  copied: Tags copied
+  copyFailed: Copy failed
+  reset: Undo my changes

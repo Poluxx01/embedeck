@@ -1,0 +1,145 @@
+extName: Embedeck
+extDescription: Bekijk hoe je links eruitzien op Discord, X, WhatsApp en 12 andere apps, op elk apparaat, licht en donker.
+locale:
+  direction: ltr
+  language: nl
+language:
+  label: Taal
+  automatic: Zelfde als de browser
+notifications: Meldingen
+loading: Pagina wordt gelezen
+view:
+  previews: Voorbeelden
+  audit: Problemen
+  editor: Bewerken
+header:
+  refresh: Pagina opnieuw lezen
+  expand: Openen in een tabblad
+address:
+  label: Adres voor het voorbeeld
+  submit: Voorbeeld van dit adres tonen
+  leave: Terug naar het huidige tabblad
+  invalid: Voer een webadres in, bijvoorbeeld example.com.
+filter:
+  platforms: Apps om te tonen
+  all: Alle apps
+  devices: Apparaten om te tonen
+  schemes: "Thema's om te tonen"
+device:
+  phone: Telefoon
+  tablet: Tablet
+  desktop: Computer
+scheme:
+  light: Licht
+  dark: Donker
+preview:
+  author: Alex
+  postedAgo: 2 u
+  fromHost: Van $1
+  noCard: "Hier is geen kaart: deze app toont alleen de link."
+export:
+  copy: Kopiëren als afbeelding
+  download: Downloaden als afbeelding
+  copied: Afbeelding gekopieerd
+  downloaded: Afbeelding gedownload
+  failed: Exporteren mislukt
+  failedHelp: Klik op het voorbeeld en probeer het opnieuw.
+  accessDenied: Embedeck heeft toegang nodig tot de site waar de afbeelding staat om die in het bestand op te nemen.
+access:
+  title: Dit tabblad kan nog niet worden gelezen
+  help: Klik in dit tabblad op het Embedeck-pictogram in de werkbalk, of sta alle sites toe zodat de voorbeelden je van tabblad naar tabblad volgen. Browserpagina's en extensiewinkels kunnen nooit worden gelezen.
+  allowSite: Deze site toestaan
+  allowAll: Alle sites toestaan
+crawl:
+  title: Crawlercontrole niet beschikbaar
+  pending: Controleren wat crawlers ontvangen…
+  received: "De voorbeelden tonen wat apps ontvangen."
+  incomplete: "Apps ontvangen niet alle tags van de pagina."
+  fromTab: "Deze voorbeelden komen uit je open tabblad, apps tonen misschien iets anders."
+  unidentified: Gelezen zonder JavaScript, maar als een gewone browser. Met toegang tot deze site vraagt Embedeck de pagina op zoals de crawler van een app.
+  httpError: "De site antwoordde met fout $1."
+  blocked: "De site weigerde de crawler met fout $1. Sommige firewalls blokkeren crawlers die ze niet kunnen verifiëren, ook als die van de apps er wel door komen."
+  needsAccess: Embedeck heeft toegang tot deze site nodig om de pagina op te vragen zoals de crawler van een app.
+  notHtml: Dit adres is een bestand en geen webpagina, dus er zijn geen tags.
+  notWeb: "Deze pagina staat niet op het web, dus geen enkele app-crawler kan erbij."
+  unreachable: "De site antwoordde niet."
+  unreachableHelp: De site antwoordde niet of verwijst door naar een ander domein. Als je alle sites toestaat, kan Embedeck doorverwijzingen volgen.
+severity:
+  error: Fout
+  warning: Waarschuwing
+  tip: Tip
+audit:
+  affected: Betrokken apps
+  clean: Geen problemen gevonden
+  cleanHelp: Elke app krijgt een titel, een beschrijving en een afbeelding die de app kan tonen.
+  cardMissing:
+    title: Geen twitter:card-tag
+    help: Voeg twitter:card met summary_large_image toe voor de grote afbeelding. X is niet de enige app die deze tag leest.
+  crawlerDifferent:
+    title: "Je tabblad bevat andere waarden"
+    help: "De voorbeelden tonen wat apps ontvangen, niet je tabblad. Sommige sites laten daar oude tags staan als je naar een andere pagina gaat."
+  descriptionLong:
+    title: Beschrijving te lang
+    help: Apps kappen de tekst voortijdig af. Zet het belangrijkste vooraan.
+  descriptionMissing:
+    title: Geen og:description-tag
+    help: Apps tonen niets of kiezen zelf een tekst.
+  hiddenFromCrawlers:
+    title: Tags onzichtbaar voor apps
+    help: JavaScript voegt deze tags toe, en app-crawlers voeren dat niet uit. Zet ze in de HTML die de server verstuurt.
+  imageAltMissing:
+    title: Geen og:image:alt-tag
+    help: Beschrijf de afbeelding voor mensen die een schermlezer gebruiken.
+  imageBroken:
+    title: Afbeelding kan niet worden geladen
+    help: Controleer of het adres bestaat en of de server toestaat dat andere sites de afbeelding tonen.
+  imageCropped:
+    title: Afbeelding wordt bijgesneden
+    help: Deze apps snijden bij tot ongeveer 1,91:1. Gebruik 1200 × 630 of houd het belangrijkste in het midden.
+  imageFormat:
+    title: Afbeeldingsformaat niet overal ondersteund
+    help: Gebruik JPEG of PNG. Meerdere apps negeren SVG en AVIF.
+  imageHeavy:
+    title: Afbeelding te zwaar
+    help: Deze apps verkleinen de afbeelding of laten die weg. Comprimeer tot onder 600 KB, dan werkt het overal.
+  imageInsecure:
+    title: Afbeelding via http
+    help: Gebruik een https-adres. Sommige apps weigeren andere adressen.
+  imageMissing:
+    title: Geen og:image-tag
+    help: De kaart heeft geen afbeelding. Voeg er een toe van 1200 × 630.
+  imageRelative:
+    title: Onvolledig afbeeldingsadres
+    help: Schrijf het volledige adres, beginnend met https://. Veel crawlers negeren relatieve adressen.
+  imageSizeMismatch:
+    title: Opgegeven afbeeldingsgrootte klopt niet
+    help: og:image:width en og:image:height moeten overeenkomen met het bestand.
+  imageSmall:
+    title: Afbeelding te klein
+    help: Deze apps tonen dan een kleinere kaart. Gebruik 1200 × 630.
+  siteNameMissing:
+    title: Geen og:site_name-tag
+    help: Apps tonen het domein in plaats van de naam van je site.
+  titleLong:
+    title: Titel te lang
+    help: Apps kappen de titel voortijdig af. Zet het belangrijkste vooraan.
+  titleMissing:
+    title: Geen og:title-tag
+    help: Apps gebruiken de paginatitel of tonen helemaal geen kaart.
+  urlMismatch:
+    title: og:url verwijst naar een ander domein
+    help: Sommige apps tonen dat domein of lezen de tags daarvan in plaats van deze.
+editor:
+  title: Titel
+  description: Beschrijving
+  image: Adres van de afbeelding
+  siteName: Naam van de site
+  themeColor: Kleur op Discord
+  card: Kaartgrootte
+  cardLarge: Groot
+  cardSmall: Klein
+  html: Tags voor de head van de pagina
+  copy: Tags kopiëren
+  copied: Tags gekopieerd
+  copyFailed: Kopiëren mislukt
+  reset: Mijn wijzigingen ongedaan maken

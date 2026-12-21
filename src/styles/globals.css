@@ -1,0 +1,97 @@
+@import 'tailwindcss' source('../');
+@import './platforms.css';
+
+:root {
+  color-scheme: light dark;
+
+  --background: light-dark(oklch(97.6% 0.001 270), oklch(17.5% 0.002 270));
+  --foreground: light-dark(oklch(23% 0.003 270), oklch(95% 0.001 270));
+  --card: light-dark(oklch(100% 0 0), oklch(21.5% 0.002 270));
+  --card-foreground: var(--foreground);
+  --popover: light-dark(oklch(100% 0 0), oklch(25% 0.002 270));
+  --popover-foreground: var(--foreground);
+  --primary: light-dark(oklch(22% 0.004 270), oklch(96% 0.002 270));
+  --primary-foreground: light-dark(oklch(99% 0 0), oklch(18% 0.004 270));
+  --secondary: light-dark(oklch(93.5% 0.002 270), oklch(28.5% 0.002 270));
+  --secondary-foreground: var(--foreground);
+  --muted: light-dark(oklch(95.5% 0.001 270), oklch(25% 0.002 270));
+  --muted-foreground: light-dark(oklch(47% 0.003 270), oklch(74% 0.003 270));
+  --accent: light-dark(oklch(90% 0.003 270), oklch(36% 0.004 270));
+  --accent-foreground: light-dark(oklch(20% 0.004 270), oklch(97% 0.002 270));
+  --border: light-dark(oklch(89% 0.002 270), oklch(33% 0.003 270));
+  --input: light-dark(oklch(82% 0.003 270), oklch(41% 0.003 270));
+  --ring: var(--primary);
+  --destructive: light-dark(oklch(53% 0.21 25), oklch(72% 0.17 22));
+  --warning: light-dark(oklch(50% 0.12 65), oklch(82% 0.14 80));
+  --success: light-dark(oklch(48% 0.12 150), oklch(78% 0.15 150));
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-warning: var(--warning);
+  --color-success: var(--success);
+
+  --radius-inset: 0.225rem;
+  --radius-control: 0.3rem;
+  --radius-surface: 0.45rem;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: system-ui, sans-serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  button,
+  label,
+  [role='tab'] {
+    cursor: pointer;
+    user-select: none;
+  }
+
+  button:disabled,
+  [aria-disabled='true'] {
+    cursor: not-allowed;
+  }
+
+  button[aria-busy='true'] {
+    cursor: progress;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 1ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 1ms !important;
+    }
+  }
+}

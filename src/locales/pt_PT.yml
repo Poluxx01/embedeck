@@ -1,0 +1,145 @@
+extName: Embedeck
+extDescription: Veja como ficam as suas ligações no Discord, X, WhatsApp e mais 12 apps, em cada dispositivo, em claro e escuro.
+locale:
+  direction: ltr
+  language: pt-PT
+language:
+  label: Idioma
+  automatic: Igual ao navegador
+notifications: Notificações
+loading: A ler a página
+view:
+  previews: Pré-visualizações
+  audit: Problemas
+  editor: Editar
+header:
+  refresh: Voltar a ler a página
+  expand: Abrir num separador
+address:
+  label: Endereço a pré-visualizar
+  submit: Pré-visualizar este endereço
+  leave: Voltar ao separador atual
+  invalid: Introduza um endereço web, por exemplo example.com.
+filter:
+  platforms: Apps a mostrar
+  all: Todas as apps
+  devices: Dispositivos a mostrar
+  schemes: Temas a mostrar
+device:
+  phone: Telemóvel
+  tablet: Tablet
+  desktop: Computador
+scheme:
+  light: Claro
+  dark: Escuro
+preview:
+  author: Alex
+  postedAgo: 2 h
+  fromHost: De $1
+  noCard: "Aqui não há cartão: esta app só mostra a ligação."
+export:
+  copy: Copiar como imagem
+  download: Transferir como imagem
+  copied: Imagem copiada
+  downloaded: Imagem transferida
+  failed: Não foi possível exportar
+  failedHelp: Clique na pré-visualização e tente novamente.
+  accessDenied: O Embedeck precisa de acesso ao site que aloja a imagem para a incluir no ficheiro.
+access:
+  title: Este separador ainda não pode ser lido
+  help: Clique no ícone do Embedeck na barra de ferramentas a partir deste separador, ou permita todos os sites para que as pré-visualizações o acompanhem de separador em separador. As páginas do navegador e as lojas de extensões nunca podem ser lidas.
+  allowSite: Permitir este site
+  allowAll: Permitir todos os sites
+crawl:
+  title: Verificação do robô indisponível
+  pending: A verificar o que os robôs recebem…
+  received: "As pré-visualizações mostram o que as apps recebem."
+  incomplete: "As apps não recebem todas as etiquetas da página."
+  fromTab: "Estas pré-visualizações vêm do seu separador aberto: as apps podem mostrar outra coisa."
+  unidentified: Página lida sem JavaScript, mas como um navegador normal. Com acesso a este site, o Embedeck pede-a como o robô de uma app.
+  httpError: "O site respondeu com o erro $1."
+  blocked: "O site recusou o robô com o erro $1. Algumas firewalls bloqueiam robôs que não conseguem verificar, mesmo quando os das apps passam."
+  needsAccess: O Embedeck precisa de acesso a este site para pedir a página como o robô de uma app.
+  notHtml: Este endereço é um ficheiro, não uma página web, por isso não tem etiquetas.
+  notWeb: "Esta página não está na web, por isso nenhum robô de apps lhe consegue chegar."
+  unreachable: "O site não respondeu."
+  unreachableHelp: O site não respondeu ou redireciona para outro domínio. Se permitir todos os sites, o Embedeck pode seguir os redirecionamentos.
+severity:
+  error: Erro
+  warning: Aviso
+  tip: Sugestão
+audit:
+  affected: Apps afetadas
+  clean: Nenhum problema
+  cleanHelp: Cada app recebe um título, uma descrição e uma imagem que consegue mostrar.
+  cardMissing:
+    title: Falta a etiqueta twitter:card
+    help: Adicione twitter:card com summary_large_image para obter a imagem grande. O X não é a única app que a lê.
+  crawlerDifferent:
+    title: "O seu separador tem outros valores"
+    help: "As pré-visualizações mostram o que as apps recebem, não o seu separador. Alguns sites deixam nele etiquetas antigas quando passa de uma página para outra."
+  descriptionLong:
+    title: Descrição demasiado longa
+    help: As apps cortam-na antes do fim. Comece pelo essencial.
+  descriptionMissing:
+    title: Falta a etiqueta og:description
+    help: As apps não mostram nada ou escolhem um texto sozinhas.
+  hiddenFromCrawlers:
+    title: Etiquetas invisíveis para as apps
+    help: Estas etiquetas são adicionadas por JavaScript, que os robôs das apps não executam. Escreva-as no HTML enviado pelo servidor.
+  imageAltMissing:
+    title: Falta a etiqueta og:image:alt
+    help: Descreva a imagem para quem usa um leitor de ecrã.
+  imageBroken:
+    title: Não é possível carregar a imagem
+    help: Confirme que o endereço existe e que o servidor permite que outros sites a mostrem.
+  imageCropped:
+    title: A imagem será cortada
+    help: Estas apps cortam para cerca de 1,91:1. Use 1200 × 630 ou mantenha o essencial ao centro.
+  imageFormat:
+    title: Formato de imagem não suportado em todo o lado
+    help: Use JPEG ou PNG. Várias apps ignoram SVG e AVIF.
+  imageHeavy:
+    title: Imagem demasiado pesada
+    help: Estas apps reduzem-na ou não a mostram. Comprima-a para menos de 600 KB para funcionar em todas.
+  imageInsecure:
+    title: Imagem servida por http
+    help: Use um endereço https. Algumas apps recusam os outros.
+  imageMissing:
+    title: Falta a etiqueta og:image
+    help: O cartão não tem imagem. Adicione uma de 1200 × 630.
+  imageRelative:
+    title: Endereço de imagem incompleto
+    help: Escreva o endereço completo, a começar por https://. Muitos robôs ignoram os relativos.
+  imageSizeMismatch:
+    title: Tamanho declarado da imagem incorreto
+    help: og:image:width e og:image:height têm de corresponder ao ficheiro.
+  imageSmall:
+    title: Imagem demasiado pequena
+    help: Estas apps passam para um cartão mais pequeno. Use 1200 × 630.
+  siteNameMissing:
+    title: Falta a etiqueta og:site_name
+    help: As apps mostram o domínio em vez do nome do seu site.
+  titleLong:
+    title: Título demasiado longo
+    help: As apps cortam-no antes do fim. Comece pelo essencial.
+  titleMissing:
+    title: Falta a etiqueta og:title
+    help: As apps usam o título da página ou não mostram nenhum cartão.
+  urlMismatch:
+    title: og:url aponta para outro domínio
+    help: Algumas apps mostram esse domínio ou leem as etiquetas dele em vez destas.
+editor:
+  title: Título
+  description: Descrição
+  image: Endereço da imagem
+  siteName: Nome do site
+  themeColor: Cor no Discord
+  card: Tamanho do cartão
+  cardLarge: Grande
+  cardSmall: Pequeno
+  html: Etiquetas para colar no head da página
+  copy: Copiar etiquetas
+  copied: Etiquetas copiadas
+  copyFailed: Não foi possível copiar
+  reset: Anular as minhas alterações

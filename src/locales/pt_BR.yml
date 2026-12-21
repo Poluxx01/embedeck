@@ -1,0 +1,145 @@
+extName: Embedeck
+extDescription: Veja como seus links aparecem no Discord, X, WhatsApp e mais 12 apps, em cada dispositivo, no claro e no escuro.
+locale:
+  direction: ltr
+  language: pt-BR
+language:
+  label: Idioma
+  automatic: Igual ao navegador
+notifications: Notificações
+loading: Lendo a página
+view:
+  previews: Prévias
+  audit: Problemas
+  editor: Editar
+header:
+  refresh: Ler a página de novo
+  expand: Abrir em uma aba
+address:
+  label: Endereço para ver a prévia
+  submit: Ver a prévia deste endereço
+  leave: Voltar para a aba atual
+  invalid: Digite um endereço web, por exemplo example.com.
+filter:
+  platforms: Apps exibidos
+  all: Todos os apps
+  devices: Dispositivos exibidos
+  schemes: Temas exibidos
+device:
+  phone: Celular
+  tablet: Tablet
+  desktop: Computador
+scheme:
+  light: Claro
+  dark: Escuro
+preview:
+  author: Alex
+  postedAgo: 2 h
+  fromHost: De $1
+  noCard: "Aqui não há cartão: este app só mostra o link."
+export:
+  copy: Copiar como imagem
+  download: Baixar como imagem
+  copied: Imagem copiada
+  downloaded: Imagem baixada
+  failed: Não foi possível exportar
+  failedHelp: Clique na prévia e tente de novo.
+  accessDenied: O Embedeck precisa de acesso ao site que hospeda a imagem para incluí-la no arquivo.
+access:
+  title: Esta aba ainda não pode ser lida
+  help: Clique no ícone do Embedeck na barra de ferramentas nesta aba, ou permita todos os sites para que as prévias acompanhem você de aba em aba. Páginas do navegador e lojas de extensões nunca podem ser lidas.
+  allowSite: Permitir este site
+  allowAll: Permitir todos os sites
+crawl:
+  title: Verificação do robô indisponível
+  pending: Verificando o que os robôs recebem…
+  received: "As prévias mostram o que os apps recebem."
+  incomplete: "Os apps não recebem todas as tags da página."
+  fromTab: "Estas prévias vêm da sua aba aberta: os apps podem mostrar outra coisa."
+  unidentified: Página lida sem JavaScript, mas como um navegador comum. Com acesso a este site, o Embedeck faz o pedido como o robô de um app.
+  httpError: "O site respondeu com o erro $1."
+  blocked: "O site recusou o robô com o erro $1. Alguns firewalls bloqueiam robôs que não conseguem verificar, mesmo quando os dos apps passam."
+  needsAccess: O Embedeck precisa de acesso a este site para pedir a página como o robô de um app.
+  notHtml: Este endereço é um arquivo, não uma página web, então não tem tags.
+  notWeb: "Esta página não está na web, então nenhum robô de app consegue acessá-la."
+  unreachable: "O site não respondeu."
+  unreachableHelp: O site não respondeu ou redireciona para outro domínio. Se você permitir todos os sites, o Embedeck pode seguir os redirecionamentos.
+severity:
+  error: Erro
+  warning: Aviso
+  tip: Dica
+audit:
+  affected: Apps afetados
+  clean: Nenhum problema
+  cleanHelp: Cada app recebe um título, uma descrição e uma imagem que consegue exibir.
+  cardMissing:
+    title: Falta a tag twitter:card
+    help: Adicione twitter:card com summary_large_image para ter a imagem grande. O X não é o único app que lê essa tag.
+  crawlerDifferent:
+    title: "Sua aba tem outros valores"
+    help: "As prévias mostram o que os apps recebem, não a sua aba. Alguns sites deixam nela tags antigas quando você passa de uma página para outra."
+  descriptionLong:
+    title: Descrição longa demais
+    help: Os apps cortam o texto antes do fim. Comece pelo mais importante.
+  descriptionMissing:
+    title: Falta a tag og:description
+    help: Os apps não mostram nada ou escolhem um texto por conta própria.
+  hiddenFromCrawlers:
+    title: Tags invisíveis para os apps
+    help: Essas tags são adicionadas por JavaScript, que os robôs dos apps não executam. Escreva-as no HTML enviado pelo servidor.
+  imageAltMissing:
+    title: Falta a tag og:image:alt
+    help: Descreva a imagem para quem usa leitor de tela.
+  imageBroken:
+    title: Não foi possível carregar a imagem
+    help: Confira se o endereço existe e se o servidor permite que outros sites a exibam.
+  imageCropped:
+    title: A imagem será cortada
+    help: Esses apps cortam para cerca de 1,91:1. Use 1200 × 630 ou deixe o mais importante no centro.
+  imageFormat:
+    title: Formato de imagem sem suporte em alguns apps
+    help: Use JPEG ou PNG. Vários apps ignoram SVG e AVIF.
+  imageHeavy:
+    title: Imagem pesada demais
+    help: Esses apps reduzem a imagem ou não a mostram. Comprima para menos de 600 KB para funcionar em todos.
+  imageInsecure:
+    title: Imagem servida por http
+    help: Use um endereço https. Alguns apps recusam os demais.
+  imageMissing:
+    title: Falta a tag og:image
+    help: O cartão não tem imagem. Adicione uma de 1200 × 630.
+  imageRelative:
+    title: Endereço de imagem incompleto
+    help: Escreva o endereço completo, começando por https://. Muitos robôs ignoram os relativos.
+  imageSizeMismatch:
+    title: Tamanho declarado da imagem incorreto
+    help: og:image:width e og:image:height precisam corresponder ao arquivo.
+  imageSmall:
+    title: Imagem pequena demais
+    help: Esses apps usam um cartão menor. Use 1200 × 630.
+  siteNameMissing:
+    title: Falta a tag og:site_name
+    help: Os apps mostram o domínio em vez do nome do seu site.
+  titleLong:
+    title: Título longo demais
+    help: Os apps cortam o texto antes do fim. Comece pelo mais importante.
+  titleMissing:
+    title: Falta a tag og:title
+    help: Os apps usam o título da página ou não mostram nenhum cartão.
+  urlMismatch:
+    title: og:url aponta para outro domínio
+    help: Alguns apps mostram esse domínio ou leem as tags dele em vez destas.
+editor:
+  title: Título
+  description: Descrição
+  image: Endereço da imagem
+  siteName: Nome do site
+  themeColor: Cor no Discord
+  card: Tamanho do cartão
+  cardLarge: Grande
+  cardSmall: Pequeno
+  html: Tags para colar no head da página
+  copy: Copiar tags
+  copied: Tags copiadas
+  copyFailed: Não foi possível copiar
+  reset: Desfazer minhas alterações

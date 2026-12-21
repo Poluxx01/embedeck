@@ -1,0 +1,179 @@
+@theme inline {
+  --color-brand-imessage: #34da50;
+  --color-brand-mastodon: #6364ff;
+
+  --color-app: var(--app);
+  --color-app-accent: var(--app-accent);
+  --color-app-border: var(--app-border);
+  --color-app-bubble: var(--app-bubble);
+  --color-app-bubble-text: var(--app-bubble-text);
+  --color-app-card: var(--app-card);
+  --color-app-media: var(--app-media);
+  --color-app-muted: var(--app-muted);
+  --color-app-text: var(--app-text);
+  --color-app-title: var(--app-title);
+
+  --font-app: var(--app-font);
+}
+
+[data-platform] {
+  --app-font: system-ui, sans-serif;
+  --app-bubble: var(--app-card);
+  --app-bubble-text: var(--app-text);
+  --app-media: light-dark(#e4e6eb, #2f3336);
+  --app-title: var(--app-text);
+}
+
+[data-platform='facebook'] {
+  --app: light-dark(#ffffff, #242526);
+  --app-accent: light-dark(#0064d1, #4599ff);
+  --app-border: light-dark(#ced0d4, #3e4042);
+  --app-card: light-dark(#f0f2f5, #3a3b3c);
+  --app-muted: light-dark(#65676b, #b0b3b8);
+  --app-text: light-dark(#050505, #e4e6eb);
+}
+
+[data-platform='x'] {
+  --app: light-dark(#ffffff, #000000);
+  --app-accent: #1d9bf0;
+  --app-border: light-dark(#cfd9de, #2f3336);
+  --app-card: light-dark(#ffffff, #000000);
+  --app-media: light-dark(#f7f9f9, #16181c);
+  --app-muted: light-dark(#536471, #71767b);
+  --app-text: light-dark(#0f1419, #e7e9ea);
+}
+
+[data-platform='linkedin'] {
+  --app: light-dark(#ffffff, #1b1f23);
+  --app-accent: light-dark(#0a66c2, #71b7fb);
+  --app-border: light-dark(rgb(0 0 0 / 15%), rgb(255 255 255 / 20%));
+  --app-card: light-dark(#edf3f8, #38434f);
+  --app-muted: light-dark(rgb(0 0 0 / 60%), rgb(255 255 255 / 60%));
+  --app-text: light-dark(rgb(0 0 0 / 90%), rgb(255 255 255 / 90%));
+}
+
+[data-platform='discord'] {
+  --app: light-dark(#ffffff, #323339);
+  --app-accent: light-dark(#006ce7, #76aff6);
+  --app-border: light-dark(#e1e2e4, #44454c);
+  --app-card: light-dark(#f2f3f5, #393a41);
+  --app-media: light-dark(#e3e5e8, #1e1f22);
+  --app-muted: light-dark(#5c5e66, #9b9da5);
+  --app-text: light-dark(#313338, #dbdee1);
+  --app-title: var(--app-accent);
+}
+
+[data-platform='slack'] {
+  --app: light-dark(#ffffff, #1a1d21);
+  --app-accent: light-dark(#1264a3, #1d9bd1);
+  --app-border: light-dark(#dddddd, #5e5e5e);
+  --app-card: transparent;
+  --app-muted: light-dark(#616061, #ababad);
+  --app-text: light-dark(#1d1c1d, #d1d2d3);
+  --app-title: var(--app-accent);
+}
+
+[data-platform='whatsapp'] {
+  --app: light-dark(#efeae2, #1d1d1d);
+  --app-accent: light-dark(#027eb5, #26bf63);
+  --app-border: transparent;
+  --app-bubble: light-dark(#d9fdd3, #1b4e39);
+  --app-card: light-dark(#cff0c9, #173e2e);
+  --app-media: light-dark(#bfe3b9, #12301f);
+  --app-muted: light-dark(#667781, #a3b2ab);
+  --app-text: light-dark(#111b21, #fafafa);
+}
+
+[data-platform='telegram'] {
+  --app: light-dark(#d5e3c4, #181818);
+  --app-accent: light-dark(#5ca853, #ffffff);
+  --app-border: transparent;
+  --app-bubble: light-dark(#eeffde, #8774e1);
+  --app-card: color-mix(in srgb, var(--app-accent) 10%, transparent);
+  --app-media: color-mix(in srgb, var(--app-accent) 20%, transparent);
+  --app-muted: light-dark(#5ca853, rgb(255 255 255 / 75%));
+  --app-text: light-dark(#000000, #ffffff);
+}
+
+[data-platform='imessage'] {
+  --app: light-dark(#ffffff, #000000);
+  --app-accent: #0088ff;
+  --app-border: transparent;
+  --app-card: light-dark(#e9e9eb, #262629);
+  --app-font: -apple-system, 'SF Pro Text', system-ui, sans-serif;
+  --app-media: light-dark(#d8d8dc, #3b3b3d);
+  --app-muted: light-dark(#8a8a8e, #8d8d93);
+  --app-text: light-dark(#000000, #ffffff);
+}
+
+[data-platform='signal'] {
+  --app: light-dark(#ffffff, #121212);
+  --app-accent: #ffffff;
+  --app-border: transparent;
+  --app-bubble: #2267f5;
+  --app-bubble-text: #ffffff;
+  --app-card: light-dark(#f6f6f6, #2e2e2e);
+  --app-media: light-dark(#e1e1e1, #3c3c3c);
+  --app-muted: light-dark(#5e5e5e, #b9b9b9);
+  --app-text: light-dark(#1b1b1b, #e9e9e9);
+}
+
+[data-platform='teams'] {
+  --app: light-dark(#f5f5f5, #1f1f1f);
+  --app-accent: light-dark(#5b5fc7, #7f85f5);
+  --app-border: light-dark(#e0e0e0, #3d3d3d);
+  --app-bubble: light-dark(#e8ebfa, #2b2b40);
+  --app-card: light-dark(#ffffff, #242424);
+  --app-muted: light-dark(#616161, #adadad);
+  --app-text: light-dark(#242424, #ffffff);
+}
+
+[data-platform='bluesky'] {
+  --app: light-dark(#ffffff, #000000);
+  --app-accent: light-dark(#0f73ff, #4291ff);
+  --app-border: light-dark(#dce2ea, #232e3e);
+  --app-card: light-dark(#ffffff, #000000);
+  --app-muted: light-dark(#405168, #a5b2c5);
+  --app-text: light-dark(#000000, #ffffff);
+}
+
+[data-platform='mastodon'] {
+  --app: light-dark(#ffffff, #15151e);
+  --app-accent: light-dark(#47309c, #d1c7ff);
+  --app-border: light-dark(rgb(112 93 214 / 20%), rgb(209 199 255 / 20%));
+  --app-card: transparent;
+  --app-media: light-dark(rgb(112 93 214 / 8%), rgb(209 199 255 / 8%));
+  --app-muted: light-dark(rgb(33 33 44 / 80%), rgb(238 237 243 / 80%));
+  --app-text: light-dark(#21212c, #eeedf3);
+}
+
+[data-platform='threads'] {
+  --app: light-dark(#ffffff, #181818);
+  --app-accent: light-dark(#0064d1, #4599ff);
+  --app-border: light-dark(rgb(0 0 0 / 15%), #333639);
+  --app-card: transparent;
+  --app-media: light-dark(#fafafa, #0a0a0a);
+  --app-muted: light-dark(#737373, #8e8e8e);
+  --app-text: light-dark(#000000, #f3f5f7);
+}
+
+[data-platform='reddit'] {
+  --app: light-dark(#ffffff, #0e1113);
+  --app-accent: light-dark(#0045ac, #7daeff);
+  --app-border: light-dark(#e5ebee, #2a3236);
+  --app-card: light-dark(#ffffff, #0e1113);
+  --app-muted: light-dark(#576f76, #8ba2ad);
+  --app-text: light-dark(#0f1a1c, #eaedef);
+}
+
+[data-platform='google'] {
+  --app: light-dark(#ffffff, #1f1f1f);
+  --app-accent: light-dark(#1a0dab, #99c3ff);
+  --app-border: light-dark(#dadce0, #3c4043);
+  --app-card: transparent;
+  --app-font: Arial, sans-serif;
+  --app-media: light-dark(#f1f3f4, #303134);
+  --app-muted: light-dark(#4d5156, #bfbfbf);
+  --app-text: light-dark(#202124, #dadce0);
+  --app-title: var(--app-accent);
+}

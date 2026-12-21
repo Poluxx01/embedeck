@@ -1,0 +1,145 @@
+extName: Embedeck
+extDescription: So sehen deine Links auf Discord, X, WhatsApp und 12 weiteren Apps aus, auf jedem Gerät, hell und dunkel.
+locale:
+  direction: ltr
+  language: de
+language:
+  label: Sprache
+  automatic: Wie im Browser
+notifications: Benachrichtigungen
+loading: Seite wird gelesen
+view:
+  previews: Vorschau
+  audit: Probleme
+  editor: Bearbeiten
+header:
+  refresh: Seite neu einlesen
+  expand: In eigenem Tab öffnen
+address:
+  label: Adresse für die Vorschau
+  submit: Vorschau dieser Adresse anzeigen
+  leave: Zurück zum aktuellen Tab
+  invalid: Gib eine Webadresse ein, zum Beispiel example.com.
+filter:
+  platforms: Angezeigte Apps
+  all: Alle Apps
+  devices: Angezeigte Geräte
+  schemes: Angezeigte Designs
+device:
+  phone: Smartphone
+  tablet: Tablet
+  desktop: Computer
+scheme:
+  light: Hell
+  dark: Dunkel
+preview:
+  author: Alex
+  postedAgo: 2 Std.
+  fromHost: Von $1
+  noCard: "Hier gibt es keine Karte: Diese App zeigt nur den Link."
+export:
+  copy: Als Bild kopieren
+  download: Als Bild herunterladen
+  copied: Bild kopiert
+  downloaded: Bild heruntergeladen
+  failed: Export fehlgeschlagen
+  failedHelp: Klicke auf die Vorschau und versuche es erneut.
+  accessDenied: Embedeck braucht Zugriff auf die Website, auf der das Bild liegt, um es in die Datei aufzunehmen.
+access:
+  title: Dieser Tab ist noch nicht lesbar
+  help: Klicke in diesem Tab auf das Embedeck-Symbol in der Symbolleiste, oder erlaube alle Websites, damit dir die Vorschau von Tab zu Tab folgt. Browserseiten und Erweiterungs-Stores sind nie lesbar.
+  allowSite: Diese Website erlauben
+  allowAll: Alle Websites erlauben
+crawl:
+  title: Crawler-Prüfung nicht verfügbar
+  pending: Es wird geprüft, was Crawler erhalten…
+  received: "Die Vorschauen zeigen, was Apps erhalten."
+  incomplete: "Apps erhalten nicht alle Tags der Seite."
+  fromTab: "Diese Vorschauen stammen aus deinem offenen Tab, Apps zeigen vielleicht etwas anderes."
+  unidentified: Ohne JavaScript gelesen, aber wie ein normaler Browser. Mit Zugriff auf diese Website fragt Embedeck die Seite so an wie der Crawler einer App.
+  httpError: "Die Website hat mit Fehler $1 geantwortet."
+  blocked: "Die Website hat den Crawler mit Fehler $1 abgewiesen. Manche Firewalls sperren Crawler, die sie nicht prüfen können, auch wenn die der Apps durchkommen."
+  needsAccess: Embedeck braucht Zugriff auf diese Website, um die Seite so anzufragen wie der Crawler einer App.
+  notHtml: Diese Adresse ist eine Datei und keine Webseite, sie hat also keine Tags.
+  notWeb: "Diese Seite liegt nicht im Web, also erreicht sie kein App-Crawler."
+  unreachable: "Die Website hat nicht geantwortet."
+  unreachableHelp: Die Website hat nicht geantwortet oder leitet auf eine andere Domain weiter. Wenn alle Websites erlaubt sind, kann Embedeck Weiterleitungen folgen.
+severity:
+  error: Fehler
+  warning: Warnung
+  tip: Tipp
+audit:
+  affected: Betroffene Apps
+  clean: Keine Probleme gefunden
+  cleanHelp: Jede App erhält einen Titel, eine Beschreibung und ein Bild, das sie anzeigen kann.
+  cardMissing:
+    title: Kein twitter:card-Tag
+    help: Füge twitter:card mit summary_large_image hinzu, um das große Bild zu bekommen. Nicht nur X liest diesen Tag.
+  crawlerDifferent:
+    title: "Dein Tab enthält andere Werte"
+    help: "Die Vorschauen zeigen, was Apps erhalten, nicht deinen Tab. Manche Websites lassen dort alte Tags stehen, wenn du die Seite wechselst."
+  descriptionLong:
+    title: Beschreibung zu lang
+    help: Apps schneiden sie vorher ab. Stelle das Wichtigste an den Anfang.
+  descriptionMissing:
+    title: Kein og:description-Tag
+    help: Apps zeigen nichts an oder wählen selbst einen Text.
+  hiddenFromCrawlers:
+    title: Tags für Apps unsichtbar
+    help: Diese Tags fügt JavaScript hinzu, das App-Crawler nicht ausführen. Schreibe sie in das HTML, das der Server sendet.
+  imageAltMissing:
+    title: Kein og:image:alt-Tag
+    help: Beschreibe das Bild für Menschen, die einen Screenreader nutzen.
+  imageBroken:
+    title: Bild lässt sich nicht laden
+    help: Prüfe, ob die Adresse existiert und der Server die Anzeige auf anderen Websites erlaubt.
+  imageCropped:
+    title: Bild wird zugeschnitten
+    help: Diese Apps schneiden auf etwa 1,91:1 zu. Nutze 1200 × 630 oder halte das Wichtige in der Mitte.
+  imageFormat:
+    title: Bildformat nicht überall unterstützt
+    help: Nutze JPEG oder PNG. Mehrere Apps ignorieren SVG und AVIF.
+  imageHeavy:
+    title: Bilddatei zu groß
+    help: Diese Apps verkleinern das Bild oder lassen es weg. Komprimiere es auf unter 600 KB, damit es überall klappt.
+  imageInsecure:
+    title: Bild über http ausgeliefert
+    help: Nutze eine https-Adresse. Manche Apps lehnen andere ab.
+  imageMissing:
+    title: Kein og:image-Tag
+    help: Die Karte hat kein Bild. Füge eines mit 1200 × 630 hinzu.
+  imageRelative:
+    title: Unvollständige Bildadresse
+    help: Schreibe die ganze Adresse, beginnend mit https://. Viele Crawler ignorieren relative Adressen.
+  imageSizeMismatch:
+    title: Angegebene Bildgröße stimmt nicht
+    help: og:image:width und og:image:height müssen zur Datei passen.
+  imageSmall:
+    title: Bild zu klein
+    help: Diese Apps zeigen dann eine kleinere Karte. Nutze 1200 × 630.
+  siteNameMissing:
+    title: Kein og:site_name-Tag
+    help: Apps zeigen die Domain statt des Namens deiner Website.
+  titleLong:
+    title: Titel zu lang
+    help: Apps schneiden ihn vorher ab. Stelle das Wichtigste an den Anfang.
+  titleMissing:
+    title: Kein og:title-Tag
+    help: Apps nutzen den Seitentitel oder zeigen gar keine Karte.
+  urlMismatch:
+    title: og:url verweist auf eine andere Domain
+    help: Manche Apps zeigen diese Domain oder lesen deren Tags statt dieser hier.
+editor:
+  title: Titel
+  description: Beschreibung
+  image: Bildadresse
+  siteName: Name der Website
+  themeColor: Farbe auf Discord
+  card: Kartengröße
+  cardLarge: Groß
+  cardSmall: Klein
+  html: Tags für den head der Seite
+  copy: Tags kopieren
+  copied: Tags kopiert
+  copyFailed: Kopieren fehlgeschlagen
+  reset: Meine Änderungen verwerfen

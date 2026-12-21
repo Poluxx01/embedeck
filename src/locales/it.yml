@@ -1,0 +1,145 @@
+extName: Embedeck
+extDescription: Guarda come appaiono i tuoi link su Discord, X, WhatsApp e altre 12 app, su ogni dispositivo, in chiaro e scuro.
+locale:
+  direction: ltr
+  language: it
+language:
+  label: Lingua
+  automatic: Come il browser
+notifications: Notifiche
+loading: Lettura della pagina
+view:
+  previews: Anteprime
+  audit: Problemi
+  editor: Modifica
+header:
+  refresh: Rileggi la pagina
+  expand: Apri in una scheda
+address:
+  label: Indirizzo da visualizzare in anteprima
+  submit: "Mostra l'anteprima di questo indirizzo"
+  leave: Torna alla scheda attuale
+  invalid: Inserisci un indirizzo web, per esempio example.com.
+filter:
+  platforms: App da mostrare
+  all: Tutte le app
+  devices: Dispositivi da mostrare
+  schemes: Temi da mostrare
+device:
+  phone: Telefono
+  tablet: Tablet
+  desktop: Computer
+scheme:
+  light: Chiaro
+  dark: Scuro
+preview:
+  author: Alex
+  postedAgo: 2 h
+  fromHost: Da $1
+  noCard: "Qui non c'è nessuna scheda: questa app mostra solo il link."
+export:
+  copy: Copia come immagine
+  download: Scarica come immagine
+  copied: Immagine copiata
+  downloaded: Immagine scaricata
+  failed: Esportazione non riuscita
+  failedHelp: "Fai clic sull'anteprima e riprova."
+  accessDenied: "Embedeck deve poter accedere al sito che ospita l'immagine per inserirla nel file."
+access:
+  title: Questa scheda non è ancora leggibile
+  help: "Fai clic sull'icona di Embedeck nella barra degli strumenti da questa scheda, oppure consenti tutti i siti per avere le anteprime da una scheda all'altra. Le pagine del browser e gli store delle estensioni non sono mai leggibili."
+  allowSite: Consenti questo sito
+  allowAll: Consenti tutti i siti
+crawl:
+  title: Verifica del crawler non disponibile
+  pending: Verifica di ciò che ricevono i crawler…
+  received: "Le anteprime mostrano ciò che ricevono le app."
+  incomplete: "Le app non ricevono tutti i tag della pagina."
+  fromTab: "Queste anteprime vengono dalla tua scheda aperta: le app potrebbero mostrare altro."
+  unidentified: "Pagina letta senza JavaScript, ma come un normale browser. Con l'accesso a questo sito, Embedeck la richiede come il crawler di un'app."
+  httpError: "Il sito ha risposto con l'errore $1."
+  blocked: "Il sito ha rifiutato il crawler con l'errore $1. Alcuni firewall bloccano i crawler che non possono verificare, anche se quelli delle app passano."
+  needsAccess: "Embedeck deve poter accedere a questo sito per richiedere la pagina come il crawler di un'app."
+  notHtml: Questo indirizzo è un file, non una pagina web, quindi non ha tag.
+  notWeb: "Questa pagina non è sul web, quindi nessun crawler di app può raggiungerla."
+  unreachable: "Il sito non ha risposto."
+  unreachableHelp: Il sito non ha risposto oppure reindirizza a un altro dominio. Se consenti tutti i siti, Embedeck può seguire i reindirizzamenti.
+severity:
+  error: Errore
+  warning: Avviso
+  tip: Consiglio
+audit:
+  affected: App interessate
+  clean: Nessun problema
+  cleanHelp: "Ogni app riceve un titolo, una descrizione e un'immagine che può mostrare."
+  cardMissing:
+    title: Manca il tag twitter:card
+    help: "Aggiungi twitter:card con summary_large_image per avere l'immagine grande. X non è l'unica app che lo legge."
+  crawlerDifferent:
+    title: "La tua scheda contiene altri valori"
+    help: "Le anteprime mostrano ciò che ricevono le app, non la tua scheda. Alcuni siti vi lasciano vecchi tag quando passi da una pagina all'altra."
+  descriptionLong:
+    title: Descrizione troppo lunga
+    help: "Le app la tagliano prima della fine. Metti l'essenziale all'inizio."
+  descriptionMissing:
+    title: Manca il tag og:description
+    help: Le app non mostrano nulla oppure scelgono un testo da sole.
+  hiddenFromCrawlers:
+    title: Tag invisibili alle app
+    help: "Questi tag sono aggiunti da JavaScript, che i crawler delle app non eseguono. Scrivili nell'HTML inviato dal server."
+  imageAltMissing:
+    title: Manca il tag og:image:alt
+    help: "Descrivi l'immagine per chi usa uno screen reader."
+  imageBroken:
+    title: Immagine non caricabile
+    help: "Verifica che l'indirizzo esista e che il server consenta agli altri siti di mostrarla."
+  imageCropped:
+    title: "L'immagine verrà ritagliata"
+    help: "Queste app ritagliano a circa 1,91:1. Usa 1200 × 630 oppure tieni l'essenziale al centro."
+  imageFormat:
+    title: Formato immagine non supportato ovunque
+    help: Usa JPEG o PNG. Diverse app ignorano SVG e AVIF.
+  imageHeavy:
+    title: Immagine troppo pesante
+    help: Queste app la rimpiccioliscono o non la mostrano. Comprimila sotto i 600 KB perché funzioni ovunque.
+  imageInsecure:
+    title: Immagine servita in http
+    help: Usa un indirizzo https. Alcune app rifiutano gli altri.
+  imageMissing:
+    title: Manca il tag og:image
+    help: "La scheda non ha un'immagine. Aggiungine una da 1200 × 630."
+  imageRelative:
+    title: "Indirizzo dell'immagine incompleto"
+    help: "Scrivi l'indirizzo intero, a partire da https://. Molti crawler ignorano quelli relativi."
+  imageSizeMismatch:
+    title: "Dimensioni dichiarate dell'immagine errate"
+    help: og:image:width e og:image:height devono corrispondere al file.
+  imageSmall:
+    title: Immagine troppo piccola
+    help: Queste app passano a una scheda più piccola. Usa 1200 × 630.
+  siteNameMissing:
+    title: Manca il tag og:site_name
+    help: Le app mostrano il dominio invece del nome del tuo sito.
+  titleLong:
+    title: Titolo troppo lungo
+    help: "Le app lo tagliano prima della fine. Metti l'essenziale all'inizio."
+  titleMissing:
+    title: Manca il tag og:title
+    help: Le app usano il titolo della pagina oppure non mostrano nessuna scheda.
+  urlMismatch:
+    title: og:url punta a un altro dominio
+    help: Alcune app mostrano quel dominio oppure leggono i suoi tag invece di questi.
+editor:
+  title: Titolo
+  description: Descrizione
+  image: "Indirizzo dell'immagine"
+  siteName: Nome del sito
+  themeColor: Colore su Discord
+  card: Dimensione della scheda
+  cardLarge: Grande
+  cardSmall: Piccola
+  html: Tag da incollare nel head della pagina
+  copy: Copia i tag
+  copied: Tag copiati
+  copyFailed: Copia non riuscita
+  reset: Annulla le mie modifiche
