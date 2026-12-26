@@ -6,6 +6,9 @@
 
 A browser extension that shows how a link will look on 15 apps before you share it.
 
+[![Get it on the Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install-4285F4?style=for-the-badge&logo=chromewebstore&logoColor=white)](https://chromewebstore.google.com/detail/abdohecjfjjecbnifpdlihchclcacjpj)
+[![Get it on Firefox Add-ons](https://img.shields.io/badge/Firefox_Add--ons-Install-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/firefox/addon/embedeck/)
+
 [![Quality](https://github.com/Poluxx01/embedeck/actions/workflows/quality.yml/badge.svg)](https://github.com/Poluxx01/embedeck/actions/workflows/quality.yml)
 [![MIT license](https://img.shields.io/badge/license-MIT-26282c)](LICENSE)
 
@@ -34,7 +37,14 @@ A browser extension that shows how a link will look on 15 apps before you share 
 Most apps don't publish their exact colors and sizes, so some details are approximate. If a preview looks wrong,
 [open an issue](https://github.com/Poluxx01/embedeck/issues) with a screenshot.
 
-## Install from source
+## Install
+
+- Chrome, Brave, Edge (126+): [Chrome Web Store](https://chromewebstore.google.com/detail/abdohecjfjjecbnifpdlihchclcacjpj).
+- Firefox (142+): [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/embedeck/).
+
+Open the panel with the icon or <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>E</kbd>.
+
+### From source
 
 You need [Bun](https://bun.sh) 1.4.4.
 
@@ -44,10 +54,8 @@ bun run build           # .output/chrome-mv3
 bun run build:firefox   # .output/firefox-mv3
 ```
 
-- Chrome, Brave, Edge (126+): turn on developer mode on the extensions page, then "Load unpacked".
-- Firefox (142+): "Load Temporary Add-on" on `about:debugging#/runtime/this-firefox`.
-
-Open the panel with the icon or <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>E</kbd>.
+- Chrome, Brave, Edge: turn on developer mode on the extensions page, then "Load unpacked".
+- Firefox: "Load Temporary Add-on" on `about:debugging#/runtime/this-firefox`.
 
 ## Development
 
